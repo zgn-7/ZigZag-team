@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/
+data/
+*.zip
+*.rar
+*.npz
+*.bmp
+*.tiff
+*.jpg
+*.png
+.idea/
+.vscode/
+.DS_Store
+
